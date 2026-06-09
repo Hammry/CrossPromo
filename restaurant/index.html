@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КОЖ — Ресторан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">КОЖ</div>
+    <ul class="nav__links">
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#menu">Меню</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <a href="#reserve" class="btn btn--outline">Забронировать</a>
+    <button class="nav__burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">О нас</a></li>
+      <li><a href="#menu" class="mobile-link">Меню</a></li>
+      <li><a href="#gallery" class="mobile-link">Галерея</a></li>
+      <li><a href="#contact" class="mobile-link">Контакты</a></li>
+      <li><a href="#reserve" class="mobile-link btn btn--gold">Забронировать</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <p class="hero__pre">Ресторан авторской кухни</p>
+      <h1 class="hero__title">КОЖ</h1>
+      <p class="hero__sub">Где вкус становится искусством</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--gold">Смотреть меню</a>
+        <a href="#reserve" class="btn btn--outline-light">Забронировать стол</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Прокрутите вниз</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image">
+          <div class="about__image-inner"></div>
+          <div class="about__badge">
+            <span class="about__badge-year">2018</span>
+            <span class="about__badge-text">Год основания</span>
+          </div>
+        </div>
+        <div class="about__text">
+          <p class="section__pre">О нас</p>
+          <h2 class="section__title">Философия вкуса и <em>ремесла</em></h2>
+          <p class="about__desc">КОЖ — это пространство, где традиции встречаются с современностью. Каждое блюдо — это история, рассказанная через локальные продукты, сезонные ингредиенты и точное мастерство.</p>
+          <p class="about__desc">Наш шеф-повар создаёт меню, которое меняется вместе с природой: весной — нежные ростки и свежие травы, летом — яркие вкусы под открытым небом, осенью — богатые, тёплые сочетания.</p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num">120+</span>
+              <span class="about__stat-label">Посадочных мест</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">40+</span>
+              <span class="about__stat-label">Позиций в меню</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">6</span>
+              <span class="about__stat-label">Лет работы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__pre">Наше меню</p>
+        <h2 class="section__title">Каждый день — <em>новый вкус</em></h2>
+      </div>
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-cat="cold">Холодные закуски</button>
+        <button class="menu__tab" data-cat="hot">Горячие блюда</button>
+        <button class="menu__tab" data-cat="dessert">Десерты</button>
+        <button class="menu__tab" data-cat="drinks">Напитки</button>
+      </div>
+      <div class="menu__grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__pre">Атмосфера</p>
+        <h2 class="section__title">Пространство, где <em>время замедляется</em></h2>
+      </div>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--large" style="background:#1a1209"></div>
+      <div class="gallery__item" style="background:#2a1c0e"></div>
+      <div class="gallery__item" style="background:#1e150a"></div>
+      <div class="gallery__item gallery__item--wide" style="background:#251a0c"></div>
+      <div class="gallery__item" style="background:#1c1308"></div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="reserve section" id="reserve">
+    <div class="container">
+      <div class="reserve__inner">
+        <div class="reserve__text">
+          <p class="section__pre">Бронирование</p>
+          <h2 class="section__title">Зарезервируйте <em>ваш стол</em></h2>
+          <p class="reserve__desc">Мы рады приветствовать вас в любой день недели. Для особых случаев — приватные залы на 10–40 человек.</p>
+          <div class="reserve__info">
+            <div class="reserve__info-item">
+              <span class="reserve__info-icon">⏰</span>
+              <div>
+                <strong>Часы работы</strong>
+                <span>Пн–Чт: 12:00–23:00</span>
+                <span>Пт–Вс: 12:00–01:00</span>
+              </div>
+            </div>
+            <div class="reserve__info-item">
+              <span class="reserve__info-icon">📍</span>
+              <div>
+                <strong>Адрес</strong>
+                <span>ул. Кожевническая, 1</span>
+                <span>Москва</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="reserve__form" id="reserveForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="fname">Имя</label>
+              <input type="text" id="fname" placeholder="Ваше имя" required />
+            </div>
+            <div class="form__group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="date">Дата</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="form__group">
+              <label for="time">Время</label>
+              <select id="time" required>
+                <option value="">Выберите время</option>
+                <option>12:00</option><option>13:00</option><option>14:00</option>
+                <option>15:00</option><option>16:00</option><option>17:00</option>
+                <option>18:00</option><option>19:00</option><option>20:00</option>
+                <option>21:00</option><option>22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="guests">Количество гостей</label>
+            <select id="guests" required>
+              <option value="">Выберите</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option>
+              <option>7–10</option><option>10+</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="comment">Пожелания</label>
+            <textarea id="comment" rows="3" placeholder="Особые пожелания, аллергии, повод..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--full">Забронировать стол</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div>
+          <p class="section__pre">Контакты</p>
+          <h2 class="section__title">Свяжитесь <em>с нами</em></h2>
+          <div class="contact__items">
+            <a href="tel:+74951234567" class="contact__item">
+              <span class="contact__icon">📞</span>
+              <span>+7 (495) 123-45-67</span>
+            </a>
+            <a href="mailto:hello@kozh.ru" class="contact__item">
+              <span class="contact__icon">✉️</span>
+              <span>hello@kozh.ru</span>
+            </a>
+            <div class="contact__item">
+              <span class="contact__icon">📍</span>
+              <span>ул. Кожевническая, 1, Москва</span>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="#" class="social__link">Instagram</a>
+            <a href="#" class="social__link">Telegram</a>
+            <a href="#" class="social__link">ВКонтакте</a>
+          </div>
+        </div>
+        <div class="contact__map">
+          <div class="map__placeholder">
+            <span>Карта</span>
+            <small>ул. Кожевническая, 1</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">КОЖ</div>
+          <p>Ресторан авторской кухни</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#about">О нас</a>
+          <a href="#menu">Меню</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#reserve">Бронирование</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <p class="footer__copy">© 2024 Ресторан КОЖ. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal__inner">
+      <div class="modal__icon">✓</div>
+      <h3>Стол забронирован!</h3>
+      <p>Мы свяжемся с вами для подтверждения в течение 15 минут.</p>
+      <button class="btn btn--gold" id="modalClose">Хорошо</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
